@@ -11,6 +11,9 @@ Full CLI reference and the statistical formalism behind the tool live in
 [`README_kish_screening.md`](README_kish_screening.md); start there for
 the complete picture.
 
+Summer research internship at the Computational Materials Physics group of the University of Vienna. 
+https://cmp.univie.ac.at
+
 ---
 
 ## The question
